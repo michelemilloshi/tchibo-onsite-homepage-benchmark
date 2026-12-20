@@ -1,0 +1,675 @@
+[
+ {
+  "shop": "tchibo.de",
+  "language": "de-DE",
+  "promo_banner": "🎄Heute 10% extra auf den Advents-SALE & 15% auf roasted.*🎄",
+  "menu_items": [
+   "Themenwelten",
+   "Kaffee",
+   "Damen",
+   "Herren",
+   "Kinder",
+   "Wohnen",
+   "Sport",
+   "Schlafen",
+   "Sale",
+   "Mehr"
+  ],
+  "menu_first_item": "Themenwelten",
+  "menu_sale_label": "Sale",
+  "menu_seasonal_item": "",
+  "sections": [
+   {
+    "heading": "Unsere Kategorien",
+    "links": 22,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Unsere Themenwelten",
+    "links": 32,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Bereit für Weihnachten",
+    "links": 12,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Der schnelle Weg zu Ihrem Lieblingskaffee",
+    "links": 14,
+    "coffee_links": 14
+   },
+   {
+    "heading": "Freuen Sie sich auf diese Themenwelten",
+    "links": 0,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Unsere Top-Kategorien für Sie",
+    "links": 24,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Unsere Kaffees, Kaffeemaschinen & passendes Zubehör",
+    "links": 24,
+    "coffee_links": 10
+   },
+   {
+    "heading": "Unsere SALE Kategorien",
+    "links": 8,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Ihre Vorteile auf tchibo.de und in der Tchibo App",
+    "links": 4,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Wir sind für Sie da!",
+    "links": 65,
+    "coffee_links": 2
+   }
+  ],
+  "n_sections": 10,
+  "coffee_section_position": 4,
+  "coffee_section_heading": "Der schnelle Weg zu Ihrem Lieblingskaffee",
+  "n_slider_teasers": 41,
+  "promo_labels_sale": 15,
+  "promo_labels_tchibocard": 0,
+  "tchibocard_in_banner": false,
+  "top_label_texts": [
+   "Deals der Woche",
+   "Code: XMAS16",
+   "Tchibo Adventskalender",
+   "Von Stiftung Warentest 07/2026 ausgezeichnet",
+   "Sparen & genießen"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": true,
+  "app_benefits_section": true
+ },
+ {
+  "shop": "tchibo.at",
+  "language": "de-AT",
+  "promo_banner": "2+1 GRATIS - mit Ihrer TchiboCard auf alle Tchibo Espresso & Caffè Crema Sorten*",
+  "menu_items": [
+   "Themenwelten",
+   "Kaffee",
+   "Damen",
+   "Herren",
+   "Kinder",
+   "Wohnen",
+   "Sport",
+   "Sale",
+   "Mehr"
+  ],
+  "menu_first_item": "Themenwelten",
+  "menu_sale_label": "Sale",
+  "menu_seasonal_item": "",
+  "sections": [
+   {
+    "heading": "Unsere Kategorien",
+    "links": 18,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Der schnelle Weg zu Ihrem Lieblingskaffee",
+    "links": 16,
+    "coffee_links": 16
+   },
+   {
+    "heading": "Wirklich Gutes entdecken.",
+    "links": 16,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Bereit für Weihnachten",
+    "links": 10,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Freuen Sie sich auf diese Themenwelten Jede Woche neu! Lassen Sie sich von unseren Kollektionen immer wieder neu inspirieren",
+    "links": 0,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Unsere Top-Kategorien für Sie",
+    "links": 24,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Aus Liebe zum Kaffee",
+    "links": 9,
+    "coffee_links": 9
+   },
+   {
+    "heading": "Weitere Angebote",
+    "links": 10,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Unsere SALE Kategorien",
+    "links": 8,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Nachhaltigkeit bei Tchibo entdecken",
+    "links": 4,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Ihre Vorteile auf tchibo.at und in der Tchibo App",
+    "links": 4,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Wir sind für Sie da!",
+    "links": 60,
+    "coffee_links": 2
+   }
+  ],
+  "n_sections": 12,
+  "coffee_section_position": 2,
+  "coffee_section_heading": "Der schnelle Weg zu Ihrem Lieblingskaffee",
+  "n_slider_teasers": 32,
+  "promo_labels_sale": 12,
+  "promo_labels_tchibocard": 0,
+  "tchibocard_in_banner": true,
+  "top_label_texts": [
+   "SALE",
+   "Deals der Woche",
+   "Bis zu 50% reduziert",
+   "Jetzt nur 15,99€/kg",
+   "Aktionspreis: 7,99€/500g (15.98€/kg)"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": true
+ },
+ {
+  "shop": "tchibo.ch",
+  "language": "de-CH",
+  "promo_banner": "🎄Tchibo Adventskalender🎄Es wird gemütlich: Wäsche & Homewear für alle!",
+  "menu_items": [
+   "Themenwelten",
+   "Kaffee",
+   "Damen",
+   "Herren",
+   "Kinder",
+   "Wohnen",
+   "Sport",
+   "Sale",
+   "Weihnachten",
+   "Mehr"
+  ],
+  "menu_first_item": "Themenwelten",
+  "menu_sale_label": "Sale",
+  "menu_seasonal_item": "Weihnachten",
+  "sections": [
+   {
+    "heading": "Unsere Kategorien",
+    "links": 16,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Unsere Themenwelten",
+    "links": 30,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Bereit für Weihnachten",
+    "links": 12,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Der schnelle Weg zu Ihrem Lieblingskaffee",
+    "links": 14,
+    "coffee_links": 14
+   },
+   {
+    "heading": "Freuen Sie sich auf diese Themenwelten",
+    "links": 0,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Unsere Top-Kategorien für Sie",
+    "links": 24,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Aus Liebe zum Kaffee",
+    "links": 5,
+    "coffee_links": 3
+   },
+   {
+    "heading": "Unsere SALE Kategorien",
+    "links": 8,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Wir sind für Sie da!",
+    "links": 63,
+    "coffee_links": 3
+   }
+  ],
+  "n_sections": 9,
+  "coffee_section_position": 4,
+  "coffee_section_heading": "Der schnelle Weg zu Ihrem Lieblingskaffee",
+  "n_slider_teasers": 32,
+  "promo_labels_sale": 10,
+  "promo_labels_tchibocard": 0,
+  "tchibocard_in_banner": false,
+  "top_label_texts": [
+   "SALE",
+   "Alle Artikel stark reduziert",
+   "Weihnachts-Rabatt",
+   "25% Tchibo Weihnachtsrabatt auf Kissen & mehr!",
+   "Aktionspreis 299 CHF + 1kg Barista Espresso *"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": false
+ },
+ {
+  "shop": "tchibo.pl",
+  "language": "pl-PL",
+  "promo_banner": "Zimowe metamorfozy❕10% od 99 PLN ❕15% od 199 PLN❕20% od 299 PLN❕",
+  "menu_items": [
+   "Kolekcje Tchibo",
+   "Kawa",
+   "Panie",
+   "Panowie",
+   "Dzieci",
+   "Dom i ogród",
+   "Sport",
+   "Outlet",
+   "Więcej"
+  ],
+  "menu_first_item": "Kolekcje Tchibo",
+  "menu_sale_label": "Outlet",
+  "menu_seasonal_item": "",
+  "sections": [
+   {
+    "heading": "Najnowsze oferty!",
+    "links": 24,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Jak kawa, to Tchibo!",
+    "links": 12,
+    "coffee_links": 12
+   },
+   {
+    "heading": "Czerp radość z naszych kolekcji",
+    "links": 29,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Oh, idą Święta!",
+    "links": 10,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Czerp radość z naszych kolekcji",
+    "links": 4,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Dalsze kategorie z outletu",
+    "links": 32,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Z miłością do kawy",
+    "links": 3,
+    "coffee_links": 3
+   },
+   {
+    "heading": "Jesteśmy tu dla Ciebie!",
+    "links": 57,
+    "coffee_links": 2
+   }
+  ],
+  "n_sections": 8,
+  "coffee_section_position": 2,
+  "coffee_section_heading": "Jak kawa, to Tchibo!",
+  "n_slider_teasers": 32,
+  "promo_labels_sale": 12,
+  "promo_labels_tchibocard": 0,
+  "tchibocard_in_banner": false,
+  "top_label_texts": [
+   "OUTLET",
+   "Promocje tygodnia",
+   "Do 20% rabatu",
+   "Strefa promocji",
+   "Barista 69,99zł/kg"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": false
+ },
+ {
+  "shop": "tchibo.cz",
+  "language": "cs-CZ",
+  "promo_banner": "Adventní kalendář 🎁 15% sleva* na pánské a sportovní oblečení",
+  "menu_items": [
+   "Přehled kolekcí",
+   "Káva",
+   "Ženy",
+   "Muži",
+   "Děti",
+   "Bydlení a zahrada",
+   "Sport",
+   "Slevy",
+   "Vánoce",
+   "Více"
+  ],
+  "menu_first_item": "Přehled kolekcí",
+  "menu_sale_label": "Slevy",
+  "menu_seasonal_item": "Vánoce",
+  "sections": [
+   {
+    "heading": "Naše kategorie",
+    "links": 16,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Vše pro kávové chvíle doma",
+    "links": 14,
+    "coffee_links": 14
+   },
+   {
+    "heading": "Naše aktuální kolekce",
+    "links": 35,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Dárky?",
+    "links": 12,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Těšíme se na nové kolekce Každý týden nové! Nechte se znovu a znovu inspirovat našimi kolekcemi",
+    "links": 0,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Naše nejlepší kategorie",
+    "links": 24,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Z lásky ke kávě",
+    "links": 11,
+    "coffee_links": 11
+   },
+   {
+    "heading": "Novinky ve Slevovém obchodě",
+    "links": 4,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Naše SLEVOVÉ kategorie",
+    "links": 8,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Jsme tu pro Vás!",
+    "links": 57,
+    "coffee_links": 1
+   }
+  ],
+  "n_sections": 10,
+  "coffee_section_position": 2,
+  "coffee_section_heading": "Vše pro kávové chvíle doma",
+  "n_slider_teasers": 38,
+  "promo_labels_sale": 10,
+  "promo_labels_tchibocard": 1,
+  "tchibocard_in_banner": false,
+  "top_label_texts": [
+   "VÝPRODEJ",
+   "Nabídka platí do 3. ledna 2027!",
+   "Nabídka týdne",
+   "Slevy",
+   "+1 kg Tchibo Barista ZDARMA"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": false
+ },
+ {
+  "shop": "tchibo.sk",
+  "language": "sk-SK",
+  "promo_banner": "🎄 VIANOČNÉ PREKVAPENIE: zľava 25 %",
+  "menu_items": [
+   "Prehľad kolekcií",
+   "Káva",
+   "Dámy",
+   "Páni",
+   "Deti",
+   "Bývanie & Záhrada",
+   "Šport",
+   "Zľavy",
+   "Vianoce",
+   "Viac"
+  ],
+  "menu_first_item": "Prehľad kolekcií",
+  "menu_sale_label": "Zľavy",
+  "menu_seasonal_item": "Vianoce",
+  "sections": [
+   {
+    "heading": "Naše kategórie",
+    "links": 14,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Všetko pre milovníkov kvalitnej kávy",
+    "links": 16,
+    "coffee_links": 16
+   },
+   {
+    "heading": "Naše aktuálne kolekcie",
+    "links": 26,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Radosť pre všetkých",
+    "links": 16,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Tešíme sa na nové kolekcie Každý týždeň nové! Nechajte sa inšpirovať našimi kolekciami znova a znova",
+    "links": 0,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Z lásky ku káve",
+    "links": 15,
+    "coffee_links": 11
+   },
+   {
+    "heading": "VÝPREDAJ v našich kategóriach",
+    "links": 12,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Sme tu pre vás!",
+    "links": 52,
+    "coffee_links": 0
+   }
+  ],
+  "n_sections": 8,
+  "coffee_section_position": 2,
+  "coffee_section_heading": "Všetko pre milovníkov kvalitnej kávy",
+  "n_slider_teasers": 36,
+  "promo_labels_sale": 14,
+  "promo_labels_tchibocard": 4,
+  "tchibocard_in_banner": false,
+  "top_label_texts": [
+   "Zľavy",
+   "Top ponuka týždňa",
+   "Platí len do DNES!",
+   "+1 kg Tchibo Barista zadarmo",
+   "30 % zľava"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": false
+ },
+ {
+  "shop": "tchibo.hu",
+  "language": "hu-HU",
+  "promo_banner": "Adventi ajánlatunk: -25% a megjelölt karácsonyi dekorációkra, TchiboCard hűségkártyával",
+  "menu_items": [
+   "Heti ajánlat",
+   "Kávé",
+   "Női",
+   "Férfi",
+   "Gyerek",
+   "Otthon",
+   "Sport",
+   "Outlet",
+   "Karácsony"
+  ],
+  "menu_first_item": "Heti ajánlat",
+  "menu_sale_label": "Outlet",
+  "menu_seasonal_item": "Karácsony",
+  "sections": [
+   {
+    "heading": "Kategóriáink",
+    "links": 20,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Kávé kiválasztása és megrendelése",
+    "links": 12,
+    "coffee_links": 12
+   },
+   {
+    "heading": "Legújabb kínálataink",
+    "links": 32,
+    "coffee_links": 2
+   },
+   {
+    "heading": "A legtöbb, mi adható",
+    "links": 10,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Hamarosan érkeznek - Ne hagyja ki!",
+    "links": 24,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Kávé, szeretettel",
+    "links": 9,
+    "coffee_links": 3
+   },
+   {
+    "heading": "További outlet ajánlatok",
+    "links": 8,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Itt megtalálhat minket",
+    "links": 53,
+    "coffee_links": 2
+   }
+  ],
+  "n_sections": 8,
+  "coffee_section_position": 2,
+  "coffee_section_heading": "Kávé kiválasztása és megrendelése",
+  "n_slider_teasers": 36,
+  "promo_labels_sale": 9,
+  "promo_labels_tchibocard": 2,
+  "tchibocard_in_banner": true,
+  "top_label_texts": [
+   "OUTLET",
+   "A hét ajánlatai",
+   "Adventi ajánlatunk",
+   "Akár -5000 Ft*",
+   "-30%"
+  ],
+  "subscription_cancel_link_in_footer": true,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": false
+ },
+ {
+  "shop": "tchibo.com.tr",
+  "language": "tr-TR",
+  "promo_banner": "Aralık Ayında Her Gün Yeni Bir Fırsat Sizi Bekliyor!🎅🏻",
+  "menu_items": [
+   "Tema",
+   "Kahve",
+   "Kadın",
+   "Erkek",
+   "Çocuk",
+   "Ev, Yaşam & Mobilya",
+   "Spor",
+   "İndirim",
+   "Yılbaşı"
+  ],
+  "menu_first_item": "Tema",
+  "menu_sale_label": "İndirim",
+  "menu_seasonal_item": "Yılbaşı",
+  "sections": [
+   {
+    "heading": "Sizin İçin Kategorilerimiz",
+    "links": 16,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Hemen sipariş ver",
+    "links": 14,
+    "coffee_links": 14
+   },
+   {
+    "heading": "Güncel Temalar",
+    "links": 25,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Yeni Yıl İçin En Güzel Hediye Fikirleri",
+    "links": 12,
+    "coffee_links": 2
+   },
+   {
+    "heading": "Yeniliklerden haberdar olun Yakında açılacak temalara göz atın!",
+    "links": 24,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Kahve Tutkusu",
+    "links": 11,
+    "coffee_links": 9
+   },
+   {
+    "heading": "İndirim Kategorilerimizi Keşfedin",
+    "links": 8,
+    "coffee_links": 0
+   },
+   {
+    "heading": "Hizmetlerimiz",
+    "links": 58,
+    "coffee_links": 14
+   }
+  ],
+  "n_sections": 8,
+  "coffee_section_position": 2,
+  "coffee_section_heading": "Hemen sipariş ver",
+  "n_slider_teasers": 31,
+  "promo_labels_sale": 8,
+  "promo_labels_tchibocard": 0,
+  "tchibocard_in_banner": false,
+  "top_label_texts": [
+   "İNDİRİM",
+   "Yeni Yıla Renk Kat!",
+   "8 Paket Barista Çekirdek Kahve'ye Esperto Hediye",
+   "Hediye Fikirleri, Kampanyalar, Sürprizler!",
+   "İndirimler & fırsatlar"
+  ],
+  "subscription_cancel_link_in_footer": false,
+  "subscription_teaser_on_homepage": false,
+  "app_benefits_section": false
+ }
+]
